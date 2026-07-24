@@ -9,7 +9,7 @@ const PricingCard = ({pricing}) => {
 
     <div>
  
-    <div className="border bg-amber-600 rounded-2xl p-4">
+    <div className=" flex flex-col border bg-amber-600 rounded-2xl p-4 flex-1">
 
         <h1 className="text-7xl">{name}</h1>
         <h4 className="text-3xl">{price}</h4>
@@ -23,6 +23,8 @@ const PricingCard = ({pricing}) => {
     features.map((feature,index)=><PricingFeature key={index} feature={feature}></PricingFeature>)
 }
     </div>
+
+<button className="btn w-full mt-4">Subscribe</button>
 
 
     </div>
